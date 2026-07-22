@@ -1,0 +1,78 @@
+{
+  "ablation": [
+    {
+      "name": "baseline",
+      "holdout_score": 0.9107586592363802,
+      "per_class_recall": [
+        0.87459,
+        0.92074,
+        0.93694
+      ],
+      "num_features": 13
+    },
+    {
+      "name": "+missing_indicators",
+      "holdout_score": 0.9500664957205655,
+      "per_class_recall": [
+        0.93523,
+        0.94875,
+        0.96622
+      ],
+      "num_features": 26
+    },
+    {
+      "name": "+numeric_interactions",
+      "holdout_score": 0.9498465104385122,
+      "per_class_recall": [
+        0.93513,
+        0.94862,
+        0.96579
+      ],
+      "num_features": 34
+    },
+    {
+      "name": "+polynomial",
+      "holdout_score": 0.9498465104385122,
+      "per_class_recall": [
+        0.93513,
+        0.94862,
+        0.96579
+      ],
+      "num_features": 41
+    },
+    {
+      "name": "+bins",
+      "holdout_score": 0.9498704402825705,
+      "per_class_recall": [
+        0.93504,
+        0.94888,
+        0.9657
+      ],
+      "num_features": 48
+    },
+    {
+      "name": "+target_encoding",
+      "holdout_score": 0.9499134604937364,
+      "per_class_recall": [
+        0.93556,
+        0.949,
+        0.96518
+      ],
+      "num_features": 54
+    }
+  ],
+  "best_name": "+missing_indicators",
+  "best_cv": 0.949131,
+  "best_per_class_recall": [
+    0.940047,
+    0.947642,
+    0.959705
+  ],
+  "best_fold_scores": [
+    0.949888,
+    0.950637,
+    0.948626,
+    0.948767,
+    0.947737
+  ]
+}

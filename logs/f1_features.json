@@ -1,0 +1,38 @@
+{
+  "ablation": [
+    {
+      "name": "p0_best",
+      "holdout_score": 0.9500664957205655,
+      "num_features": 26
+    },
+    {
+      "name": "+g1_health_risk_scores",
+      "holdout_score": 0.9498243282346323,
+      "num_features": 31
+    },
+    {
+      "name": "+g2_lifestyle_consistency",
+      "holdout_score": 0.9497490246252159,
+      "num_features": 36
+    },
+    {
+      "name": "+g3_interactions",
+      "holdout_score": 0.9497998447330938,
+      "num_features": 46
+    }
+  ],
+  "best_name": "p0_best",
+  "best_cv": 0.949131,
+  "best_per_class_recall": [
+    0.940047,
+    0.947642,
+    0.959705
+  ],
+  "best_fold_scores": [
+    0.949888,
+    0.950637,
+    0.948626,
+    0.948767,
+    0.947737
+  ]
+}

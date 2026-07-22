@@ -1,0 +1,38 @@
+{
+  "ablation": [
+    {
+      "name": "p0_best",
+      "holdout_score": 0.9500664957205655,
+      "num_features": 26
+    },
+    {
+      "name": "+group_te",
+      "holdout_score": 0.950039370832954,
+      "num_features": 27
+    },
+    {
+      "name": "+group_stats",
+      "holdout_score": 0.9500866112505791,
+      "num_features": 48
+    },
+    {
+      "name": "+error_clusters",
+      "holdout_score": 0.9500718019962694,
+      "num_features": 49
+    }
+  ],
+  "best_name": "+group_stats",
+  "best_cv": 0.9488,
+  "best_per_class_recall": [
+    0.940766,
+    0.947089,
+    0.958544
+  ],
+  "best_fold_scores": [
+    0.949467,
+    0.950563,
+    0.948586,
+    0.948414,
+    0.946968
+  ]
+}

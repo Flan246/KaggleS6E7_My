@@ -1,0 +1,145 @@
+{
+  "models": {
+    "lgb_baseline": {
+      "cv": 0.949131,
+      "per_class_recall": [
+        0.940047,
+        0.947642,
+        0.959705
+      ],
+      "fold_scores": [
+        0.949888,
+        0.950637,
+        0.948626,
+        0.948767,
+        0.947737
+      ]
+    },
+    "catboost": {
+      "cv": 0.867733,
+      "per_class_recall": [
+        0.993805,
+        0.819411,
+        0.789983
+      ],
+      "fold_scores": [
+        0.866329,
+        0.870759,
+        0.868757,
+        0.86557,
+        0.86725
+      ]
+    },
+    "xgb_weighted": {
+      "cv": 0.949781,
+      "per_class_recall": [
+        0.93684,
+        0.949853,
+        0.96265
+      ],
+      "fold_scores": [
+        0.950458,
+        0.951671,
+        0.948907,
+        0.949665,
+        0.948204
+      ]
+    },
+    "mlp": {
+      "cv": 0.864554,
+      "per_class_recall": [
+        0.993101,
+        0.814511,
+        0.786051
+      ],
+      "fold_scores": [
+        0.864888,
+        0.866495,
+        0.87113,
+        0.859388,
+        0.860871
+      ]
+    },
+    "random_forest": {
+      "cv": 0.946529,
+      "per_class_recall": [
+        0.938447,
+        0.947014,
+        0.954127
+      ],
+      "fold_scores": [
+        0.947786,
+        0.949148,
+        0.945857,
+        0.947412,
+        0.942442
+      ]
+    }
+  },
+  "overlap_with_lgb": {
+    "lgb_baseline": 1.0,
+    "catboost": 0.3514924723696806,
+    "xgb_weighted": 0.9333060753282986,
+    "mlp": 0.3526720120901725,
+    "random_forest": 0.8866144405908176
+  },
+  "selected_models": [
+    "xgb_weighted",
+    "random_forest",
+    "lgb_baseline"
+  ],
+  "ensembles": [
+    {
+      "name": "avg_selected",
+      "models": [
+        "xgb_weighted",
+        "random_forest",
+        "lgb_baseline"
+      ],
+      "cv": 0.949398,
+      "per_class_recall": [
+        0.939368,
+        0.948722,
+        0.960103
+      ]
+    },
+    {
+      "name": "weighted_selected",
+      "models": [
+        "xgb_weighted",
+        "random_forest",
+        "lgb_baseline"
+      ],
+      "cv": 0.949422,
+      "per_class_recall": [
+        0.939373,
+        0.948773,
+        0.960121
+      ]
+    },
+    {
+      "name": "stacking_selected",
+      "models": [
+        "xgb_weighted",
+        "random_forest",
+        "lgb_baseline"
+      ],
+      "cv": 0.920482,
+      "per_class_recall": [
+        0.971913,
+        0.914177,
+        0.875355
+      ]
+    }
+  ],
+  "best_ensemble": "weighted_selected",
+  "threshold_calibration": {
+    "base_cv": 0.949422,
+    "tuned_cv": 0.949895,
+    "offsets": [
+      -0.249946,
+      0.115324,
+      0.134622
+    ]
+  }
+}

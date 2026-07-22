@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.so
+.DS_Store
+.ipynb_checkpoints/
+data/raw/*.csv
+data/processed/*.csv
+data/external/*.csv
+models/*
+submissions/*.csv
+logs/*.log
+reports/*.png
+*.pkl
+*.joblib
+.kaggle/

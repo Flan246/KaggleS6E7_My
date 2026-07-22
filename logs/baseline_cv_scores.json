@@ -1,0 +1,11 @@
+{
+  "cv_balanced_accuracy": 0.90762,
+  "fold_scores": [
+    0.907813,
+    0.90875,
+    0.908704,
+    0.907317,
+    0.905514
+  ],
+  "metric": "balanced_accuracy"
+}

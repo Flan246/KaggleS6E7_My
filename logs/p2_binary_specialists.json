@@ -1,0 +1,13 @@
+{
+  "multi_cv": 0.949131,
+  "combined_cv": 0.949131,
+  "best_weights": {
+    "w_fit": 0.0,
+    "w_unhealthy": 0.0
+  },
+  "per_class_recall": [
+    0.940047,
+    0.947642,
+    0.959705
+  ]
+}
