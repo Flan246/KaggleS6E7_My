@@ -32,6 +32,10 @@ Kaggle competition workspace for **[Playground Series - Season 6, Episode 7](htt
 
    This generates `submissions/final_submission.csv`.
 
+## Data source
+
+The data comes from the official [Kaggle Playground Series - Season 6, Episode 7](https://www.kaggle.com/competitions/playground-series-s6e7/data) competition page. Download `train.csv`, `test.csv`, and `sample_submission.csv` from there and place them in `data/raw/`. The data itself is not committed to this repository (see `.gitignore`).
+
 ## Kaggle API credentials setup
 
 If you want to use `src/download_data.py`, Kaggle needs to authenticate you:
@@ -78,7 +82,6 @@ If you want to use `src/download_data.py`, Kaggle needs to authenticate you:
 │   ├── confusion_matrix.png
 │   └── feature_importance.png
 ├── logs/                     # CV scores and experiment logs
-└── tests/                    # unit tests
 ```
 
 ## Key learnings
@@ -95,3 +98,7 @@ See `reports/S6E7_experiment_log.md` for the full experiment record.
 
 - Do not commit raw data, model files, or submissions to version control (see `.gitignore`).
 - Random seed and target column name are centralized in `src/config.py`.
+
+## License
+
+[MIT](LICENSE)

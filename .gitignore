@@ -14,3 +14,8 @@ reports/*.png
 *.pkl
 *.joblib
 .kaggle/
+catboost_info/
+saved_models/*.ckpt
+.pt_tmp/
+data/raw/*.zip
+data/processed/*.npy
